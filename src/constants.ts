@@ -10,6 +10,23 @@ import bibliothekCardImg from './assets/images/bibliothek-card-reference.webp';
 export const PRODUCT_1_URL = 'https://wissens-portal.vercel.app/';
 export const PRODUCT_2_URL = 'https://geheimebibliothek.netlify.app/';
 
+/**
+ * Forward campaign tracking (utm_*) from the bio link to the product page,
+ * so each video/photo can be credited with the sales it generates.
+ * Layout and destinations stay exactly as configured.
+ */
+export function withTrackingParams(destination: string): string {
+  if (typeof window === 'undefined') return destination;
+  const incoming = new URLSearchParams(window.location.search);
+  const tracking = new URLSearchParams();
+  incoming.forEach((value, key) => {
+    if (key.toLowerCase().startsWith('utm_')) tracking.set(key, value);
+  });
+  const query = tracking.toString();
+  if (!query) return destination;
+  return destination + (destination.includes('?') ? '&' : '?') + query;
+}
+
 export const ASSETS = {
   portalBackground: portalBackgroundImg,
   apothekeCard800: apothekeCard800Img,

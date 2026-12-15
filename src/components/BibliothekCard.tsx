@@ -1,5 +1,5 @@
 import React from 'react';
-import { ASSETS, PRODUCT_2_URL } from '../constants';
+import { ASSETS, PRODUCT_2_URL, withTrackingParams } from '../constants';
 import { useLanguage } from '../context/LanguageContext';
 
 export const BibliothekCard: React.FC = () => {
@@ -10,7 +10,7 @@ export const BibliothekCard: React.FC = () => {
     <article id="card-verborgene-bibliothek" className="group relative w-full overflow-hidden rounded-[18px] shadow-[0_14px_38px_-10px_rgba(0,0,0,.9)] transition-transform duration-300 hover:-translate-y-1">
       <a
         id="btn-bibliothek-betreten"
-        href={PRODUCT_2_URL}
+        href={withTrackingParams(PRODUCT_2_URL)}
         target="_blank"
         rel="noopener noreferrer"
         aria-label={card.imageAlt}
