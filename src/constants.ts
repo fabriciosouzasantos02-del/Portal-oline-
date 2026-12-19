@@ -10,7 +10,7 @@ import { ENTWURMUNG_CARD_DATA_URI } from './assets/entwurmungCardData';
 /** Product destinations linked from the bio site cards. */
 export const PRODUCT_1_URL = 'https://wissens-portal.vercel.app/';
 export const PRODUCT_2_URL = 'https://geheimebibliothek.netlify.app/';
-export const PRODUCT_3_URL = 'https://deworming-protocol.netlify.app/';
+export const PRODUCT_3_URL = 'https://deworming-protocol-sigma.vercel.app/';
 
 /**
  * Forward campaign tracking (utm_*) from the bio link to the product page,
