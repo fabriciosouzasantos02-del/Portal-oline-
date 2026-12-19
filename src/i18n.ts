@@ -25,8 +25,11 @@ export interface LanguageContent {
     description: string;
     imageAlt: string;
   };
+  card3: {
+    description: string;
+    imageAlt: string;
+  };
   footer: {
-    quote: string;
   };
   accessibility: {
     languageSelector: string;
@@ -77,8 +80,11 @@ export const TRANSLATIONS: Record<SupportedLanguage, LanguageContent> = {
       description: 'Verborgene Schriften, geheime Zivilisationen, verbotenes Wissen, spirituelle Wahrheiten.',
       imageAlt: 'Verborgene Bibliothek – Wissen um den Heiligen Gral',
     },
+    card3: {
+      description: 'Sie leben in Ihnen und ernähren sich von Ihnen. Das vollständige natürliche Protokoll, um sich zu befreien — im Rhythmus des Mondes.',
+      imageAlt: 'Das Protokoll zur Entwurmung – Gegen energetische Vampire',
+    },
     footer: {
-      quote: 'Archive, die niemals hätten gesehen werden dürfen, verborgene Experimente, verbotene Intelligenz; in diesen Archiven und Schriften ist die Zukunft bereits geschehen.',
     },
     accessibility: {
       languageSelector: 'Sprachauswahl',
@@ -106,8 +112,11 @@ export const TRANSLATIONS: Record<SupportedLanguage, LanguageContent> = {
       description: 'Hidden writings, secret civilizations, forbidden knowledge and spiritual truths.',
       imageAlt: 'Hidden Library – Knowledge of the Holy Grail',
     },
+    card3: {
+      description: 'They live inside you and feed on you. The complete natural protocol to set yourself free — in the rhythm of the moon.',
+      imageAlt: 'The Deworming Protocol – Against Energetic Vampires',
+    },
     footer: {
-      quote: 'Archives that should never have been seen, hidden experiments and forbidden intelligence; in these archives and writings, the future has already happened.',
     },
     accessibility: {
       languageSelector: 'Language selection',
@@ -135,8 +144,11 @@ export const TRANSLATIONS: Record<SupportedLanguage, LanguageContent> = {
       description: 'Écrits cachés, civilisations secrètes, savoir interdit et vérités spirituelles.',
       imageAlt: 'Verborgene Bibliothek – Le savoir du Saint Graal',
     },
+    card3: {
+      description: 'Ils vivent en vous et se nourrissent de vous. Le protocole naturel complet pour vous libérer — au rythme de la lune.',
+      imageAlt: 'Le protocole de déparasitage – Contre les vampires énergétiques',
+    },
     footer: {
-      quote: 'Des archives qui n’auraient jamais dû être vues, des expériences cachées et une intelligence interdite ; dans ces archives et ces écrits, l’avenir a déjà eu lieu.',
     },
     accessibility: {
       languageSelector: 'Choix de la langue',
@@ -164,8 +176,11 @@ export const TRANSLATIONS: Record<SupportedLanguage, LanguageContent> = {
       description: 'Escritos ocultos, civilizaciones secretas, conocimiento prohibido y verdades espirituales.',
       imageAlt: 'Verborgene Bibliothek – Conocimiento del Santo Grial',
     },
+    card3: {
+      description: 'Viven dentro de ti y se alimentan de ti. El protocolo natural completo para liberarte — al ritmo de la luna.',
+      imageAlt: 'El protocolo de desparasitación – Contra los vampiros energéticos',
+    },
     footer: {
-      quote: 'Archivos que nunca debieron ser vistos, experimentos ocultos e inteligencia prohibida; en estos archivos y escritos, el futuro ya ha sucedido.',
     },
     accessibility: {
       languageSelector: 'Selección de idioma',
@@ -193,8 +208,11 @@ export const TRANSLATIONS: Record<SupportedLanguage, LanguageContent> = {
       description: 'Escritos ocultos, civilizações secretas, conhecimentos proibidos e verdades espirituais.',
       imageAlt: 'Verborgene Bibliothek – Conhecimento sobre o Santo Graal',
     },
+    card3: {
+      description: 'Eles vivem dentro de você e se alimentam de você. O protocolo natural completo para se libertar — no ritmo da lua.',
+      imageAlt: 'O protocolo de desparasitação – Contra vampiros energéticos',
+    },
     footer: {
-      quote: 'Arquivos que jamais deveriam ter sido vistos, experimentos ocultos e inteligência proibida; nesses arquivos e escritos, o futuro já aconteceu.',
     },
     accessibility: {
       languageSelector: 'Seleção de idioma',

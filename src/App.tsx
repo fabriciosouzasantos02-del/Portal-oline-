@@ -2,6 +2,7 @@ import React from 'react';
 import { AmbientBackground } from './components/AmbientBackground';
 import { ApothekeCard } from './components/ApothekeCard';
 import { BibliothekCard } from './components/BibliothekCard';
+import { EntwurmungCard } from './components/EntwurmungCard';
 import { Footer } from './components/Footer';
 import { Header } from './components/Header';
 import { LanguageProvider } from './context/LanguageContext';
@@ -18,6 +19,7 @@ export default function App() {
           <main className="mx-auto flex w-full max-w-[820px] flex-col gap-5 sm:gap-7">
             <BibliothekCard />
             <ApothekeCard />
+            <EntwurmungCard />
           </main>
 
           <Footer />

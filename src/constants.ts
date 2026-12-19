@@ -5,10 +5,12 @@ import apothekeCardImg from './assets/images/apotheke-card-reference.webp';
 import bibliothekCard800Img from './assets/images/bibliothek-card-reference-800.webp';
 import bibliothekCard1200Img from './assets/images/bibliothek-card-reference-1200.webp';
 import bibliothekCardImg from './assets/images/bibliothek-card-reference.webp';
+import { ENTWURMUNG_CARD_DATA_URI } from './assets/entwurmungCardData';
 
 /** Product destinations linked from the bio site cards. */
 export const PRODUCT_1_URL = 'https://wissens-portal.vercel.app/';
 export const PRODUCT_2_URL = 'https://geheimebibliothek.netlify.app/';
+export const PRODUCT_3_URL = 'https://deworming-protocol.netlify.app/';
 
 /**
  * Forward campaign tracking (utm_*) from the bio link to the product page,
@@ -35,4 +37,5 @@ export const ASSETS = {
   bibliothekCard800: bibliothekCard800Img,
   bibliothekCard1200: bibliothekCard1200Img,
   bibliothekCard: bibliothekCardImg,
+  entwurmungCard: ENTWURMUNG_CARD_DATA_URI,
 } as const;
